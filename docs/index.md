@@ -4,7 +4,8 @@ Public viewing page for the synthetic MLX QLoRA Enterprise Migration Intake Assi
 
 **Not for production use. Not clinically validated. Synthetic enterprise text only.**
 
-Repository: [https://github.com/ai-xps/model-adaptation-lab](https://github.com/ai-xps/model-adaptation-lab)
+- Repository: [https://github.com/ai-xps/model-adaptation-lab](https://github.com/ai-xps/model-adaptation-lab)
+- Project README: [https://github.com/ai-xps/model-adaptation-lab/blob/main/README.md](https://github.com/ai-xps/model-adaptation-lab/blob/main/README.md)
 
 ## Aim
 
@@ -22,14 +23,16 @@ Show whether QLoRA on Apple Silicon can make a 4-bit instruction model emit a st
 
 ## Start here
 
-1. [Project README](../README.md)
-2. [Aims and objectives](../experiments/model-adaptation-lab/docs/AIMS_AND_OBJECTIVES.md)
-3. [Architecture](../experiments/model-adaptation-lab/docs/ARCHITECTURE.md)
-4. [Output contract](../experiments/model-adaptation-lab/docs/OUTPUT_CONTRACT.md)
-5. [Experiment report](../experiments/model-adaptation-lab/reports/experiment_report.md)
-6. [Reviewer guide](../experiments/model-adaptation-lab/reports/reviewer_guide.md)
-7. [Safety](../experiments/model-adaptation-lab/SAFETY.md)
-8. [Limitations](../experiments/model-adaptation-lab/docs/LIMITATIONS.md)
+1. [Aims and objectives](https://github.com/ai-xps/model-adaptation-lab/blob/main/experiments/model-adaptation-lab/docs/AIMS_AND_OBJECTIVES.md)
+2. [Architecture](https://github.com/ai-xps/model-adaptation-lab/blob/main/experiments/model-adaptation-lab/docs/ARCHITECTURE.md)
+3. [Output contract](https://github.com/ai-xps/model-adaptation-lab/blob/main/experiments/model-adaptation-lab/docs/OUTPUT_CONTRACT.md)
+4. [Evaluation protocol](https://github.com/ai-xps/model-adaptation-lab/blob/main/experiments/model-adaptation-lab/docs/PROTOCOL.md)
+5. [Data card](https://github.com/ai-xps/model-adaptation-lab/blob/main/experiments/model-adaptation-lab/docs/DATA_CARD.md)
+6. [Experiment report](https://github.com/ai-xps/model-adaptation-lab/blob/main/experiments/model-adaptation-lab/reports/experiment_report.md)
+7. [Reviewer guide](https://github.com/ai-xps/model-adaptation-lab/blob/main/experiments/model-adaptation-lab/reports/reviewer_guide.md)
+8. [Safety](https://github.com/ai-xps/model-adaptation-lab/blob/main/experiments/model-adaptation-lab/SAFETY.md)
+9. [Limitations](https://github.com/ai-xps/model-adaptation-lab/blob/main/experiments/model-adaptation-lab/docs/LIMITATIONS.md)
+10. [Lab README](https://github.com/ai-xps/model-adaptation-lab/blob/main/experiments/model-adaptation-lab/README.md)
 
 ## Held-out snapshot
 
