@@ -1,0 +1,104 @@
+{
+  "baseline": {
+    "n": 90,
+    "json_parse_rate": 1.0,
+    "strict_schema_pass_rate": 0.7666666666666667,
+    "workstream_accuracy": 0.7666666666666667,
+    "workstream_macro_f1": 0.37083906524710797,
+    "migration_strategy_accuracy": 0.6555555555555556,
+    "migration_strategy_macro_f1": 0.37007832269121904,
+    "source_environment_accuracy": 0.7555555555555555,
+    "target_environment_accuracy": 0.7444444444444445,
+    "risk_flags": {
+      "micro_precision": 0.4423076923076923,
+      "micro_recall": 1.0,
+      "micro_f1": 0.6133333333333333,
+      "macro_precision": 0.1111111111111111,
+      "macro_recall": 0.1111111111111111,
+      "macro_f1": 0.1111111111111111
+    },
+    "missing_information": {
+      "micro_precision": 0.6907216494845361,
+      "micro_recall": 0.5037593984962406,
+      "micro_f1": 0.5826086956521739,
+      "macro_precision": 0.6765873015873016,
+      "macro_recall": 0.37623517786561267,
+      "macro_f1": 0.4579586315074067
+    },
+    "human_review_precision": 0.1891891891891892,
+    "human_review_recall": 0.15555555555555556,
+    "human_review_f1": 0.17073170731707318,
+    "evidence_quote_validity_rate": 0.3333333333333333,
+    "full_record_exact_match": 0.0,
+    "invalid_malformed_output_rate": 0.23333333333333334,
+    "semantic_pass_rate": 0.3333333333333333
+  },
+  "adapted": {
+    "n": 90,
+    "json_parse_rate": 0.9777777777777777,
+    "strict_schema_pass_rate": 0.9444444444444444,
+    "workstream_accuracy": 0.9444444444444444,
+    "workstream_macro_f1": 0.43139329805996474,
+    "migration_strategy_accuracy": 0.9222222222222223,
+    "migration_strategy_macro_f1": 0.5318452380952381,
+    "source_environment_accuracy": 0.9333333333333333,
+    "target_environment_accuracy": 0.9111111111111111,
+    "risk_flags": {
+      "micro_precision": 0.7307692307692307,
+      "micro_recall": 0.8260869565217391,
+      "micro_f1": 0.7755102040816326,
+      "macro_precision": 0.1111111111111111,
+      "macro_recall": 0.09178743961352658,
+      "macro_f1": 0.10052910052910052
+    },
+    "missing_information": {
+      "micro_precision": 0.88,
+      "micro_recall": 0.9924812030075187,
+      "micro_f1": 0.9328621908127208,
+      "macro_precision": 0.7291666666666666,
+      "macro_recall": 0.7445652173913043,
+      "macro_f1": 0.7363526570048309
+    },
+    "human_review_precision": 0.5641025641025641,
+    "human_review_recall": 0.4888888888888889,
+    "human_review_f1": 0.5238095238095238,
+    "evidence_quote_validity_rate": 0.5888888888888889,
+    "full_record_exact_match": 0.05555555555555555,
+    "invalid_malformed_output_rate": 0.05555555555555555,
+    "semantic_pass_rate": 0.5888888888888889
+  },
+  "absolute_delta_adapted_minus_baseline": {
+    "json_parse_rate": -0.022222222222222254,
+    "strict_schema_pass_rate": 0.1777777777777777,
+    "workstream_accuracy": 0.1777777777777777,
+    "workstream_macro_f1": 0.06055423281285677,
+    "migration_strategy_accuracy": 0.2666666666666667,
+    "migration_strategy_macro_f1": 0.16176691540401905,
+    "source_environment_accuracy": 0.1777777777777778,
+    "target_environment_accuracy": 0.16666666666666663,
+    "human_review_precision": 0.3749133749133749,
+    "human_review_recall": 0.3333333333333333,
+    "human_review_f1": 0.3530778164924506,
+    "evidence_quote_validity_rate": 0.2555555555555556,
+    "full_record_exact_match": 0.05555555555555555,
+    "invalid_malformed_output_rate": -0.17777777777777778,
+    "semantic_pass_rate": 0.2555555555555556,
+    "risk_flags": {
+      "micro_precision": 0.28846153846153844,
+      "micro_recall": -0.17391304347826086,
+      "micro_f1": 0.16217687074829934,
+      "macro_precision": 0.0,
+      "macro_recall": -0.01932367149758453,
+      "macro_f1": -0.010582010582010581
+    },
+    "missing_information": {
+      "micro_precision": 0.18927835051546393,
+      "micro_recall": 0.4887218045112781,
+      "micro_f1": 0.35025349516054693,
+      "macro_precision": 0.052579365079365004,
+      "macro_recall": 0.36833003952569165,
+      "macro_f1": 0.2783940254974242
+    }
+  },
+  "note": "Deltas are absolute differences on a synthetic held-out set. They are not percentage improvements."
+}

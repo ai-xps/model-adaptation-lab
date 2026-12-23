@@ -1,0 +1,10 @@
+{
+  "experiment_id": "qlora-qwen3-4b-migration-v1",
+  "prompt_sha256": "feceec7d21b56a291cc760cce976532c9340f943cd59a6572e41d4ea9ad52440",
+  "test_sha256": "45206cbe2dd8ee35606b3bdca7bfcac4f489457d4058cd33ed6b0d09b94c52b6",
+  "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+  "base_model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "temperature": 0.0,
+  "max_tokens": 512,
+  "decoding": "greedy"
+}

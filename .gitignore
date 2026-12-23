@@ -1,0 +1,13 @@
+.DS_Store
+.kombai/
+experiments/model-adaptation-lab/.venv/
+experiments/model-adaptation-lab/.pytest_cache/
+experiments/model-adaptation-lab/.ruff_cache/
+experiments/model-adaptation-lab/**/__pycache__/
+experiments/model-adaptation-lab/**/*.py[cod]
+experiments/model-adaptation-lab/*.egg-info/
+experiments/model-adaptation-lab/src/*.egg-info/
+experiments/model-adaptation-lab/artifacts/qlora/
+experiments/model-adaptation-lab/artifacts/runs/
+experiments/model-adaptation-lab/artifacts/smoke/
+experiments/model-adaptation-lab/**/*.safetensors

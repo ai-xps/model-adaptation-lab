@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "model-adaptation-lab"
+version = "0.1.0"
+description = "Synthetic MLX QLoRA lab for enterprise migration intake extraction."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+authors = [{ name = "ai-xps" }]
+dependencies = [
+  "pydantic==2.10.4",
+  "pyyaml==6.0.2",
+  "scikit-learn==1.6.1",
+]
+
+[project.optional-dependencies]
+mlx = [
+  "mlx==0.31.2",
+  "mlx-lm==0.31.3",
+]
+dev = [
+  "pytest==8.3.4",
+  "ruff==0.8.4",
+]
+
+[project.scripts]
+malab = "model_adaptation_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]

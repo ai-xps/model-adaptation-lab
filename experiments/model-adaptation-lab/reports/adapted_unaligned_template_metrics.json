@@ -1,0 +1,34 @@
+{
+  "n": 90,
+  "json_parse_rate": 0.0,
+  "strict_schema_pass_rate": 0.0,
+  "workstream_accuracy": 0.0,
+  "workstream_macro_f1": 0.0,
+  "migration_strategy_accuracy": 0.0,
+  "migration_strategy_macro_f1": 0.0,
+  "source_environment_accuracy": 0.0,
+  "target_environment_accuracy": 0.0,
+  "risk_flags": {
+    "micro_precision": 0.0,
+    "micro_recall": 0.0,
+    "micro_f1": 0.0,
+    "macro_precision": 0.0,
+    "macro_recall": 0.0,
+    "macro_f1": 0.0
+  },
+  "missing_information": {
+    "micro_precision": 0.0,
+    "micro_recall": 0.0,
+    "micro_f1": 0.0,
+    "macro_precision": 0.0,
+    "macro_recall": 0.0,
+    "macro_f1": 0.0
+  },
+  "human_review_precision": 0.0,
+  "human_review_recall": 0.0,
+  "human_review_f1": 0.0,
+  "evidence_quote_validity_rate": 0.0,
+  "full_record_exact_match": 0.0,
+  "invalid_malformed_output_rate": 1.0,
+  "semantic_pass_rate": 0.0
+}

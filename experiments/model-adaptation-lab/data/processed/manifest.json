@@ -1,0 +1,124 @@
+{
+  "experiment_id": "qlora-qwen3-4b-migration-v1",
+  "generator_version": "1.0.0",
+  "schema_version": "1.0.0",
+  "seed": 42,
+  "split_counts": {
+    "train": 420,
+    "valid": 90,
+    "test": 90
+  },
+  "family_counts": {
+    "train": {
+      "app-refactor-linux-gcp": 21,
+      "app-rehost-vmware-aws": 21,
+      "app-replatform-windows-azure": 21,
+      "data-missing-classification": 21,
+      "data-residency-eu": 21,
+      "data-warehouse-replatform": 21,
+      "db-mainframe-retain": 21,
+      "db-missing-target": 21,
+      "db-oracle-to-postgres": 21,
+      "iam-hybrid-unknown": 21,
+      "iam-missing-owner": 21,
+      "iam-privileged-cutover": 21,
+      "infra-downtime-window": 21,
+      "infra-linux-lift": 21,
+      "infra-windows-eol": 21,
+      "integ-api-replatform": 21,
+      "integ-dependency-chain": 21,
+      "integ-esb-replace": 21,
+      "sec-boundary-review": 21,
+      "unclear-conflicting-targets": 21
+    },
+    "valid": {
+      "app-retain-onprem": 23,
+      "db-sqlserver-rehost-aws": 23,
+      "infra-vmware-exit": 22,
+      "sec-compliance-gap": 22
+    },
+    "test": {
+      "data-platform-retain": 23,
+      "iam-ad-to-entra": 23,
+      "integ-missing-inventory": 22,
+      "unclear-incomplete-request": 22
+    }
+  },
+  "class_distributions": {
+    "workstream": {
+      "application": 86,
+      "data_platform": 86,
+      "database": 86,
+      "identity_access": 86,
+      "infrastructure": 85,
+      "integration": 85,
+      "security_compliance": 43,
+      "unclear": 43
+    },
+    "migration_strategy": {
+      "refactor": 42,
+      "rehost": 214,
+      "replace": 21,
+      "replatform": 171,
+      "retain": 55,
+      "retire": 12,
+      "unknown": 85
+    },
+    "source_environment": {
+      "linux": 129,
+      "mainframe_zos": 21,
+      "on_prem": 107,
+      "oracle": 21,
+      "postgresql": 21,
+      "sql_server": 65,
+      "unknown": 64,
+      "vmware": 85,
+      "windows_server": 87
+    },
+    "target_environment": {
+      "aws": 171,
+      "azure": 172,
+      "gcp": 84,
+      "linux": 23,
+      "mainframe_zos": 21,
+      "on_prem": 23,
+      "postgresql": 21,
+      "unknown": 85
+    },
+    "risk_flags": {
+      "data_residency": 21,
+      "downtime_window": 65,
+      "identity_cutover": 44,
+      "integration_dependency": 106,
+      "legacy_runtime": 42,
+      "license_constraint": 21,
+      "missing_rollback": 22,
+      "security_boundary": 64,
+      "unsupported_os": 21
+    },
+    "missing_information": {
+      "data_classification": 44,
+      "downtime_window": 42,
+      "integration_inventory": 64,
+      "migration_strategy": 85,
+      "owner_contact": 66,
+      "rollback_plan": 22,
+      "source_environment": 64,
+      "target_environment": 85
+    },
+    "human_review_required": {
+      "False": 365,
+      "True": 235
+    }
+  },
+  "hashes": {
+    "train": "32df44c6e48dd6d60577cfbbe29a2441e3adb968c27d9204abd58344598c0d32",
+    "valid": "39619a8689b4e6e7f858931ee19c80dbb2805131dc4b76623694242682d0029c",
+    "test": "45206cbe2dd8ee35606b3bdca7bfcac4f489457d4058cd33ed6b0d09b94c52b6",
+    "train_gold": "0d2bc726ce924af27a10a31f943b2908e28585b61ab532ee132e01f0601e951d",
+    "valid_gold": "8af3b9c7f415c7e74c3c8f2cde7c9fe4f93b9253c57490b30919a14f9c90998c",
+    "test_gold": "f5e72883c16c460fdecf89ddd25eef773c198f654e3b137136fc700be15ffea0"
+  },
+  "synthetic": true,
+  "externally_validated": false
+}

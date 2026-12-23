@@ -1,0 +1,14 @@
+{
+  "system": "Darwin",
+  "machine": "arm64",
+  "platform": "macOS-27.3-arm64-arm-64bit",
+  "python": "3.12.13",
+  "darwin_arm64": true,
+  "free_disk_gb": 934.95,
+  "disk_ok": true,
+  "mlx_available": true,
+  "mlx_lm_version": "0.31.3",
+  "mlx_error": null,
+  "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+  "model_cached": true
+}

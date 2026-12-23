@@ -1,0 +1,36 @@
+{
+  "train": [
+    "app-refactor-linux-gcp",
+    "app-rehost-vmware-aws",
+    "app-replatform-windows-azure",
+    "data-missing-classification",
+    "data-residency-eu",
+    "data-warehouse-replatform",
+    "db-mainframe-retain",
+    "db-missing-target",
+    "db-oracle-to-postgres",
+    "iam-hybrid-unknown",
+    "iam-missing-owner",
+    "iam-privileged-cutover",
+    "infra-downtime-window",
+    "infra-linux-lift",
+    "infra-windows-eol",
+    "integ-api-replatform",
+    "integ-dependency-chain",
+    "integ-esb-replace",
+    "sec-boundary-review",
+    "unclear-conflicting-targets"
+  ],
+  "valid": [
+    "app-retain-onprem",
+    "db-sqlserver-rehost-aws",
+    "infra-vmware-exit",
+    "sec-compliance-gap"
+  ],
+  "test": [
+    "data-platform-retain",
+    "iam-ad-to-entra",
+    "integ-missing-inventory",
+    "unclear-incomplete-request"
+  ]
+}
