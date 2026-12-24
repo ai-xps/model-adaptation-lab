@@ -8,6 +8,8 @@ Public repository: [https://github.com/ai-xps/model-adaptation-lab](https://gith
 
 This workspace is not the AI-XPS Healthcare Intelligence Platform. The lab is isolated here so platform CI and RAG modules stay untouched.
 
+The folder name also mentions scaling. That scaling work is not started. `experiments/` currently contains `model-adaptation-lab` only. Do not treat the lab held-out metrics as a scaling result.
+
 ## Aim
 
 Show whether QLoRA on Apple Silicon can make a 4-bit instruction model emit a strict JSON migration-intake record from synthetic enterprise requests, and measure that change against a frozen baseline.
