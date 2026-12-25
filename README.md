@@ -1,5 +1,8 @@
 # Model Adaptation Lab
 
+
+Portfolio context: see the [AI-XPS Portfolio Capability Map](https://github.com/ai-xps/ai-engineering-bridge/blob/main/PORTFOLIO_CAPABILITY_MAP.md) for this repository's role, related engineering capabilities, reviewer evidence and current claim boundaries.
+
 Inspectable MLX QLoRA lab for a **synthetic** Enterprise Migration Intake Assistant.
 
 **Not for production migration decisions. Not clinically validated. Synthetic enterprise text only.** See [experiments/model-adaptation-lab/SAFETY.md](experiments/model-adaptation-lab/SAFETY.md).
